@@ -1,0 +1,37 @@
+name: Publish LearnPath
+
+on:
+  push:
+    branches: ["main"]
+    paths:
+      - "modules/06-learnpath-final/source/website/dist/**"
+      - ".github/workflows/static.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+      - name: Upload LearnPath website
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: modules/06-learnpath-final/source/website/dist
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
