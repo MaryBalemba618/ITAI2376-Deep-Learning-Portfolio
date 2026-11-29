@@ -1,7 +1,7 @@
 # LearnPath final project
 
 Group name: LearnPath  
-Participant and submitting student: Mary Balemba  
+Participant and submitting student: Mary  
 Course: ITAI2376  
 Project choice: Option 4 Interactive Learning Companion  
 Development environment: Google Colab
