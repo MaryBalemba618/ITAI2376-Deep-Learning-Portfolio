@@ -1,11 +1,11 @@
 # My learning journey
 
-At the beginning of this course, I focused on learning the names of frameworks and neural network types. Comparing TensorFlow with PyTorch helped me see that choosing a tool depends on what I need to build. The CNN Cheetah assignment then helped me explain how a network uses patterns, while also thinking about misleading backgrounds and unfamiliar images.
+At the beginning of this course, I focused on understanding the frameworks and network types. Comparing TensorFlow with PyTorch helped me see why the choice of tool depends on the project. The CNN Cheetah assignment helped me explain how a network finds image patterns and why backgrounds can affect its predictions.
 
-Explaining gradient descent to a younger audience was a useful challenge. I had to understand loss and the learning rate well enough to explain them with a simple example. I carried that idea into LearnPath by keeping lessons short and giving the learner another step after a mistake.
+Explaining gradient descent to an 11-year-old was a useful challenge. I had to understand loss and the learning rate well enough to describe them with a simple example. I used the same approach in LearnPath by keeping lessons short and giving the learner another step after a mistake.
 
-My diffusion midterm made the training process more concrete. I worked through imports, runtime settings and model outputs. The saved loss curve helped me follow progress across 30 epochs. Looking at generated samples also reminded me that a numerical score answers only part of the question.
+The diffusion midterm helped me follow the training process. I worked through imports and runtime settings, then looked at the loss curve across 30 epochs. The generated samples showed me why I need to inspect the images as well as the scores.
 
-Arrival added another lesson about evidence. A familiar word or a fluent response can still carry the wrong meaning. I would ask for clarification and keep the original context when I do not have enough support for an interpretation.
+Arrival reminded me that recognizing words does not always mean understanding a message. Context and clarification matter when more than one meaning is possible.
 
-For my final project, I brought these lessons into LearnPath. I separated deterministic answer checking from explanation selection and tested retries, hints and rejected expressions. I can show passing software tests and a simulated policy comparison. I still need a real learner study before claiming better learning. Before an investor presentation, I would also need curriculum review, accessibility feedback and a clearer plan for account storage and support.
+For my final project, I brought these lessons into LearnPath. I tested wrong answers, hints and retries, and kept answer checking separate from explanation selection. My next step is to have the lessons reviewed and see how students use the app. That feedback would help me decide what to improve before expanding it.
